@@ -57,8 +57,8 @@ class _CardGamePageState extends State<CardGamePage> {
           return GestureDetector(
             onTap: rotateCards,
             child: Container(
-              width: 150,
-              height: 225,
+              width: 120,
+              height: 180,
               margin: const EdgeInsets.all(4),
               color: Colors.transparent,
             ),
@@ -68,8 +68,8 @@ class _CardGamePageState extends State<CardGamePage> {
           onTap: () => changeFamily(index),
           child: Container(
             margin: const EdgeInsets.all(4),
-            width: 150,
-            height: 225,
+            width: 120,
+            height: 180,
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(8),
               image: DecorationImage(
